@@ -1,0 +1,27 @@
+/assets feito
+  /css feito
+  /js feito
+  /img feito
+
+/admin feito
+  dashboard.php feito
+  gerenciar.php feito
+
+/actions feito
+  auth_login.php feito
+  auth_logout.php feito
+  crud_doacoes.php feito
+
+/config feito
+  conexão.php feito
+
+/includes feito
+  footer.php feito
+  header.php feito
+
+/database feito
+  setup.sql feito
+
+login.php feito
+cadastro.php feito
+index.php feito
