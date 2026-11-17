@@ -16,12 +16,17 @@
                         <h1>Solidariza</h1>
                     </a>
                 </div>
-                <div class="menu-links">
-                    <a href="index.php">Inicío</a>
-                    <a href="#">Campanhas</a>
-                    <a href="login.php">Entrar</a>
-                    <a href="cadastro.php">Cadastrar</a>
-                </div>
+                <button class="menu-toggle" aria-label="Abrir menu">
+                    <span class="linha"></span>
+                    <span class="linha"></span>
+                    <span class="linha"></span>
+                </button>    
+                <ul class="menu-links">
+                    <li><a href="index.php">Inicío</a></li>
+                    <li><a href="#">Campanhas</a></li>
+                    <li><a href="login.php">Entrar</a></li>
+                    <li><a href="cadastro.php">Cadastrar</a></li>
+                </ul>
             </nav>
         </div>
     </header>
