@@ -20,6 +20,10 @@
     --sombra-leve: 0 4px 6px rgba(0,0,0,0.05);
     --sombra-hover: 0 8px 15px rgba(0,0,0,0.1);
     
+    /* Bordas */
+    --borda-pequena: 6px;
+    --borda-media: 8px;
+
     /* Tipografia */
     --fonte-principal: 'Inter', sans-serif;
 }
@@ -185,6 +189,7 @@ ul {
 }
 
 .hero-imagem img {
+    border-radius: var(--borda-media);
     max-width: 100%;
     height: auto;
     /* Adiciona uma animação suave de flutuação para dar vida à página */
@@ -336,6 +341,7 @@ ul {
         transform: translateY(0);
         opacity: 1;
         pointer-events: auto;
+        display: flex;
     }
     
     /* Animação do botão virando um "X" */
