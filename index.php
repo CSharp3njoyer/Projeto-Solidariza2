@@ -7,7 +7,7 @@
 
             <div class="hero-botoes">
                 <a href="#" class="btn-sustentavel btn-grande">Quero doar</a>
-                <a href="#" class="btn-grande btn-secundario">Ver campanhas</a>
+                <a href="#campanhas" class="btn-grande btn-secundario">Ver campanhas</a>
             </div>
         </div>
         <div class="hero-imagem">
@@ -31,6 +31,41 @@
                 <h4>3. solidarize-se</h4>
                 <p>A ONG aprova seu item e planeja e coleta. Sustentabilidade e apoio social em um só lugar.</p>
             </div>
+        </div>
+    </section>  
+    <section id="campanhas" class="vitrine-campanhas">
+        <div class="cabecalho-secao">
+            <h3>Campanhas Ativas</h3>
+            <p>Escolha a causa faça diferença hoje mesmo.</p>
+        </div>
+        <div class="grid-campanhas">
+            <article class="card-campanha">
+                <span class="badge-status ativa">Ativa</span>
+                <h4>Campanha do agasalho</h4>
+                <p class="descricao-campanha">Arrecadação de roupas de inverno, corbertores e calçados em bom estado para famílias em situação de vulnerabilidade.</p>
+                <div class="rodape-card">
+                    <a href="cadastro.php" class="btn-bloco btn-sustentavel">Quero doar</a>
+                </div>
+            </article>
+
+            <article class="card-campanha">
+                <span class="badge-status ativa">Ativa</span>
+                <h4>Cesta básica solidaria</h4>
+                <p class="descricao-campanha">Does alimentos não perecíveis e itens de higiene para montagem de cestas destinadas a comunidade local.</p>
+                <div class="rodape-card">
+                    <a href="cadastro.php" class="btn-bloco btn-sustentavel">Quero doar</a>
+                </div>
+            </article>
+
+            <article class="card-campanha">
+                <span class="badge-status ativa">Ativa</span>
+                <h4>Móveis que transformam</h4>
+                <p class="descricao-campanha">Doe móveis usados e eletrodomésticos em bom estado.</p>
+                <div class="rodape-card">
+                    <a href="cadastro.php" class="btn-bloco btn-sustentavel">Quero doar</a>
+                </div>
+            </article>
+
         </div>
     </section>
 </main>
