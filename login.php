@@ -1,11 +1,11 @@
-<?php include_once 'includes/header.php'; ?>
+<?php include_once './includes/header.php'; ?>
     <main class="conteudo-principal container-form">
         <section class="card-form card-form-pequeno">
             <div class="cabecalho-form">
                 <h2>Entrar no Solidariza</h2>
                 <p>Acesse sua conta para acompanhar ou registrar doações</p>
             </div>
-            <form id="form-login" class="formulario" method="post" action="./actions/auth_login.php">
+            <form id="form-login" name="form-login" class="formulario" method="post" action="./actions/auth_login.php">
 
                 <div class="grupo-input">
                     <label for="email">E-mail</label>
@@ -22,4 +22,4 @@
             </div>
         </section>
     </main>
-<?php include_once 'includes/footer.php'; ?>
+<?php include_once './includes/footer.php'; ?>
