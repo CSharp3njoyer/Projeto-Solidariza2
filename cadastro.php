@@ -56,6 +56,7 @@
                                 minlength="6" 
                                 required
                             >
+                            <small id="erro-senha" class="mensagem-erro"></small>
                         </div>
 
                     </div>
@@ -132,7 +133,7 @@
                 <button type="submit" class="btn-sustentavel btn-bloco btn-grande">Cadastrar</button>
             </form>
             <div class="rodape-form">
-
+                <p>Já tem uma conta? <a href="login.php">Faça login</a></p>
             </div>
         </section>
     </main>
