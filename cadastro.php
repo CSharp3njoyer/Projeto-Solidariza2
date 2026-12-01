@@ -6,7 +6,20 @@
                 <h2>Criar Donta de Doador</h2>
                 <p>Preencha seus dados para participar das campanhas de arrecadação</p>
             </div>
-            <form id="form-cadastro" name="form-cadastro" class="formulario" method="POST" action="./actions/auth_login.php">
+            <?php if(isset($_GET['erro'])){
+                $mensagensErro = [
+                    'campos_obrigatorios' => 'Por favor, preencha todos os campos',
+                    'email-invalido' => 'O email informado é inválido',
+                    'senha_curta' => 'A senha deve ter no mínimo 6 caracteres',
+                    'endereco_invalido' => 'O endereço informado é inválido',
+                    'email_existente' => 'O email informado já está cadastrado',
+                    'sistema' => 'Ocorreu um erro no sistema. Tente novamente mais tarde.'
+                ];
+                $codigo = $_GET['erro'];
+                $texto = $mensagensErro[$codigo] ?? 'Erro desconhecido';
+                echo "<div class='alerta alerta-erro'>".htmlspecialchars($texto)."</div>";
+            } ?>
+            <form id="form-cadastro" name="form-cadastro" class="formulario" method="POST" action="./actions/auth_cadastro.php">
                 <fieldset class="grupo-secao">
                     <legend>Dados Pessoais e Acesso</legend>
                     <div class="grupo-input">
@@ -84,7 +97,7 @@
                             <input 
                                 type="text"
                                 id="bairro"
-                                name="bairo"
+                                name="bairro"
                                 placeholder="preenchimento automático"
                                 required
                             >
@@ -104,11 +117,11 @@
 
                     <div class="linha-dupla">
                         <div class="grupo-input">
-                            <label for="localidade">Localidade</label>
+                            <label for="cidade">Cidade</label>
                             <input 
                                 type="text"
-                                id="localidade"
-                                name="localidade"
+                                id="cidade"
+                                name="cidade"
                                 placeholder="preenchimento automático"
                                 maxlength="100"
                                 required
