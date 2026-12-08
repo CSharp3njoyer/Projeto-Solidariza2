@@ -2,6 +2,7 @@
 
 config/conexao.php
 config/conexao_exemplo.php
+config/teste_conexao.php
 
 
 .DS_Store
