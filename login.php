@@ -16,6 +16,18 @@
                         echo "<div class='alerta alerta-sucesso'>".htmlspecialchars($texto)."</div>";
                     }
                   } 
+
+                  if(isset($_GET['erro'])){
+                    $mensagensErro = [
+                        'campos_vazios' => 'Informe e-mail e senha.',
+                        'credenciais' => 'Faça login para continuar.',
+                        'acesso_negado' => 'Faça login para continuar.',
+                        'sistema' => 'Erro ao tentar autenticar, tente novamente mais tarde.'
+                    ];
+
+                    $textoErro = $mensagensErro[$_GET['erro']] ?? 'Não foi possível realizar o login.';
+                    echo "<div class='alerta alerta-erro'>".htmlspecialchars($textoErro). "</div>";
+                  }
             ?>
             <form id="form-login" name="form-login" class="formulario" method="post" action="./actions/auth_login.php">
 

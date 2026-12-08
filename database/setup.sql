@@ -47,3 +47,4 @@ insert into campanhas (titulo, descricao, status) values
 ('Móveis que transformam', 'Doe móveis usados e eletrodomésticos em bom estado.', 'ativa');
 
 select * from campanhas;
+SELECT * from usuarios;

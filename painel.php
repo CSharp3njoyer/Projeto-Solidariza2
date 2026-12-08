@@ -1,68 +1,26 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fofura Canina</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<?php 
+    require_once 'includes/protege_rota.php';
+    include_once 'includes/header.php';
+?>
 
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: grid;
-            place-items: center;
-            background: linear-gradient(135deg, #ffecd2, #fcb69f);
-            font-family: Arial, sans-serif;
-        }
-
-        main {
-            width: min(900px, 92%);
-            text-align: center;
-        }
-
-        h1 {
-            margin: 0 0 24px;
-            color: #563d2d;
-            font-size: clamp(2rem, 6vw, 4.5rem);
-        }
-
-        .dogs {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-        }
-
-        .dogs img {
-            width: 100%;
-            height: 280px;
-            object-fit: cover;
-            border-radius: 18px;
-            box-shadow: 0 10px 25px rgba(86, 61, 45, 0.25);
-        }
-
-        @media (max-width: 700px) {
-            .dogs {
-                grid-template-columns: 1fr;
-            }
-
-            .dogs img {
-                height: 220px;
-            }
-        }
-    </style>
-</head>
-<body>
-    <main>
-        <h1>Copiei 30kg de codigo!</h1>
-
-        <div class="dogs">
-            <img src="./assets/img/imagem.png" alt="Cachorro feliz">
-            <img src="./assets/img/imagem.png" alt="Cachorro brincando">
-            <img src="./assets/img/imagem.png" alt="Cachorro fofo">
-        </div>
+    <main class="conteudo-principal" style="padding: 50px 20px; min-height: 75vh;"> 
+        <section class="conteudo-principal" style="max-width: 900px; margin: 0 auto;">
+            <div class="cabecalho-form" style="text-align: left;">
+                <h2>Bem-vindo(a), <?php echo $_SESSION['usuario_nome']; ?></h2>
+                <p>
+                    Você está autenticado como:
+                    <strong><?php echo htmlspecialchars(ucfirst($_SESSION['usuario_nivel'])); ?></strong>
+                </p>
+            </div>
+            <div class="alerta alerta-sucesso" style="text-align: left;">
+                Sessão ativa com sucesso! Esta página está protegida por <br>
+                <code>includes/protege_rota.php</code>. <br> 
+            </div>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 20px;">
+                <a href="index.php#campanhas" class="btn-sustentavel">Campanhas ativas</a>
+                <a href="actions/auth_logout.php" class="link-entrar" style="padding: 12px 20px;">Sair da conta</a>
+            </div>
+        </section>
     </main>
-</body>
-</html>
+
+<?php include_once 'includes/footer.php'; ?>
