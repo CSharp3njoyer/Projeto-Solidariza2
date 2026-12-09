@@ -18,6 +18,7 @@ create table usuarios (
     data_cadastro datetime not null default current_timestamp
 );
 
+
 -- tabela campanhas
 create table campanhas (
     id int auto_increment primary key,
@@ -48,3 +49,7 @@ insert into campanhas (titulo, descricao, status) values
 
 select * from campanhas;
 SELECT * from usuarios;
+
+INSERT INTO usuarios (nome, email, senha, cep, logradouro, bairo, cidade, uf, nivel_acesso, data_cadastro) VALUES
+('CARLOS ADMIN', 'admin@adm.com', '$2y$10$2RDT28k5pEPkxuculsWTKuYsf54sbBb3hj3ySfKcIVZCpqQ0HPY2G', '63240970', 'Rua José Leite Martins', 'Centro', 'Abaiara', 'CE', 'admin', '2026-12-08 11:17:46');
+-- UPDATE usuarios SET nivel_acesso = 'admin' where id = 3;
